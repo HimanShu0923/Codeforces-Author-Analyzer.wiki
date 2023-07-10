@@ -1,5 +1,8 @@
 Codeforces-Author-Analyzer - Design doc
 
+Author(s) - @Aksh-Bansal-dev, @HimanShu0923, @Lawful2002, @jatin142002
+Status - Draft
+
 ## Overview
 
 
