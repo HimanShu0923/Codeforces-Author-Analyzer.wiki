@@ -1,7 +1,9 @@
-Codeforces-Author-Analyzer - Design doc
+Codeforces-Author-Analyzer
 
-Author(s) - @Aksh-Bansal-dev, @HimanShu0923, @Lawful2002, @jatin142002
-Status - Draft
+**Author(s)**: [Aksh Bansal](https://github.com/Aksh-Bansal-dev), [Himanshu Aggarwal](https://github.com/HimanShu0923), [Harshvardhan Singh](https://github.com/Lawful2002), [Jatin Mehra](https://github.com/jatin142002)  
+**Status**: Draft
+
+---
 
 ## Overview
 
