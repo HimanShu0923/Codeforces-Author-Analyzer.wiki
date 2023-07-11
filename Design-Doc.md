@@ -47,7 +47,7 @@ TABLE problem(
   contest_id int,  
   index string,    # Index of problem. Note: we can also store `problem_url` instead if we don't require `index` anywhere
   name string,     # Problem name
-  points float,    # difficulty rating
+  rating int,    # difficulty rating
   problem_id int   # used as foreign key for getting tags
   PRIMARY KEY (problem_id)
 )
