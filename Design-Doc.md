@@ -84,6 +84,10 @@ We will go with a relational database as scalability is not our biggest concern.
 We will use [Planetscale](https://planetscale.com/) which offers managed MySQL databases and has a free tier with 5 GB storage.
 Reference for pricing details: [link](https://planetscale.com/pricing)
 
+### Access Patterns
+- get all the problems made by an author
+- filter problems based on their tags
+
 ### Schema
 ```
 TABLE author_contest(
