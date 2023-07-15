@@ -45,6 +45,22 @@ Codeforces-Author-Analyzer
 
 # Backend
 
+### System Overview
+
+The backend of the system is designed to carry out two primary functions:
+1. Accept HTTP requests from the frontend, fetch data from the database, and return the data to the frontend.
+2. Periodically fetch and manipulate data from an external API, and then store it in the database for further use.
+
+### Tech Stack
+- **Language**: Python
+- **Hosting**: AWS
+- **Architecture** : Serverless
+
+#### Reasons for using Serverless architecture (AWS lambda) instead of the traditional server-based architecture.
+1. **Simplicity and Speed of development**: With AWS Lambda, we can focus on writing my application logic instead of setting up and maintaining a complete web framework.
+2. **Scalability**: AWS Lambda automatically scales the application in response to incoming traffic. So we don't have to handle scaling, unlike in traditional backend server setups.
+3. **Cost Efficiency**: With AWS Lambda, I only pay for the compute time that we consume. There is no charge when our code is not running. This suited our project requirements better than running and maintaining a full server which has costs even during idle time."
+
 # Database
 For storage, we have 2 options - Relational database and Non-relational database. 
 #### Relational Database 
