@@ -9,7 +9,9 @@ Codeforces-Author-Analyzer
 
 # Hosting
 
-## Comparison Between Traditional Hosting and Cloud Hosting Services
+## Using Amazon AWS for hosting our services.
+
+### Comparison Between Traditional Hosting and Cloud Hosting Services
 
 | Aspects | Traditional Hosting | Cloud Hosting |
 | ------- | ---------------------- | ---------------- |
@@ -18,13 +20,13 @@ Codeforces-Author-Analyzer
 | **Availability** | Downtime can occur if the server encounters an issue | High uptime and availability are guaranteed, as your site is replicated across multiple servers |
 | **Ease of Deployment** | Deployment may require more technical knowledge  | User-friendly interfaces make deployment easier |
 
-## Conclusion
+#### Conclusion
 
 - While traditional hosting might seem less complicated, it often involves higher costs, lower performance, and less reliability compared to cloud hosting.
 - Cloud hosting provides a cost-effective, efficient, and highly reliable solution, with easy deployment processes.
 - For personal projects, cloud hosting services, due to their scalability and cost-effectiveness, are usually a better choice.
 
-## Comparison between AWS, Google Cloud, and Oracle Cloud Services
+### Comparison between AWS, Google Cloud, and Oracle Cloud Services
 
 | Factors | AWS | Google Cloud | Oracle Cloud |
 | ------- | --- | ------------ | ------------ |
@@ -33,7 +35,7 @@ Codeforces-Author-Analyzer
 | **Availability** | Extensively available with global coverage. | Slightly less coverage than AWS but is expanding quickly | Though expanding, it's behind AWS and Google Cloud |
 | **Ease of Deployment** | AWS Amplify makes it easy to host static web pages. AWS' management console is user-friendly | Google App Engine is a well-documented platform and Cloud Build makes it really easy to deploy your applications | User interface is less easy to use compared to AWS and Google Cloud |
 
-## Conclusion
+### Conclusion
 
  - Both AWS and Google Cloud provide significant support for our project with their services. However, AWS has a mature ecosystem with extensive and well-documented SDKs which can simplify development.
 
