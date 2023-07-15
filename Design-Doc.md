@@ -73,7 +73,7 @@ The backend needs to fetch the following data from Codeforces API:
  2. Contest details using [contest.list](https://codeforces.com/apiHelp/methods#contest.list)
 
    - We need contest ID, contest name, and contest authors
-   - This data will be used to populate the contest and author_contest tables in our database
+   - This data will be used to populate the author_contest table in our database
 
 #### This will ensure our database has the latest contest and problem data from Codeforces API to serve the frontend requests.
 
