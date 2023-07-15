@@ -61,6 +61,23 @@ The backend of the system is designed to carry out two primary functions:
 2. **Scalability**: AWS Lambda automatically scales the application in response to incoming traffic. So we don't have to handle scaling, unlike in traditional backend server setups.
 3. **Cost Efficiency**: With AWS Lambda, I only pay for the compute time that we consume. There is no charge when our code is not running. This suited our project requirements better than running and maintaining a full server which has costs even during idle time."
 
+### Data Fetching
+
+The backend needs to fetch the following data from Codeforces API:
+
+ 1. Problem details using [problemset.problems](https://codeforces.com/apiHelp/methods#problemset.problems)
+
+   - We need problem name, tags, and contest_ID for each problem
+   - This data will be used to populate the problem and tag tables in our database
+
+ 2. Contest details using [contest.list](https://codeforces.com/apiHelp/methods#contest.list)
+
+   - We need contest ID, contest name, and contest authors
+   - This data will be used to populate the contest and author_contest tables in our database
+
+#### This will ensure our database has the latest contest and problem data from Codeforces API to serve the frontend requests.
+
+
 # Database
 For storage, we have 2 options - Relational database and Non-relational database. 
 #### Relational Database 
